@@ -159,4 +159,79 @@
       </div>
     </div>
   </section>
+  <section id="contact">
+    <h2>Start Your Project</h2>
+    <p class="subtitle">Fill out the quick form below to message me directly on WhatsApp</p>
+    <div class="contact-box">
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" id="clientName" placeholder="Enter your name" />
+      </div>
+      <div class="form-group">
+        <label>Service Needed</label>
+        <select id="serviceType">
+          <option value="Botpress AI Chatbot">Botpress AI Chatbot (Website / WhatsApp)</option>
+          <option value="WordPress Website">WordPress Website + AI Integration</option>
+          <option value="TikTok / Reels AI Video Ads">TikTok / Reels AI Video Ads</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Project Details</label>
+        <textarea id="projectMsg" rows="3" placeholder="Tell me briefly about your business or website..."></textarea>
+      </div>
+      <button class="btn btn-primary" style="width: 100%;" onclick="sendWhatsApp()">Send Message on WhatsApp</button>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 Malik Ahtisham. All Rights Reserved. | <a href="https://fiverr.com" target="_blank" style="color: #38bdf8;">Fiverr Profile</a>
+  </footer>
+
+  <script>
+    function filterProjects(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.project-item').forEach(item => {
+        if (category === 'all' || item.getAttribute('data-category') === category) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    function askBot(question) {
+      const chatBody = document.getElementById('chat-body');
+      const uMsg = document.createElement('div');
+      uMsg.className = 'msg user-msg';
+      uMsg.textContent = question;
+      chatBody.appendChild(uMsg);
+
+      let reply = "I capture leads 24/7, answer FAQs from your business data, and sync directly with your CRM!";
+      if (question.includes('Google Calendar')) {
+        reply = "Yes! I check your available slots in real-time and book appointments straight into your Google Calendar.";
+      } else if (question.includes('Delivery')) {
+        reply = "Most custom AI Chatbots and WordPress landing pages are delivered within 2 to 4 days!";
+      }
+
+      setTimeout(() => {
+        const bMsg = document.createElement('div');
+        bMsg.className = 'msg bot-msg';
+        bMsg.textContent = reply;
+        chatBody.appendChild(bMsg);
+        chatBody.scrollTop = chatBody.scrollHeight;
+      }, 400);
+    }
+
+    function sendWhatsApp() {
+      const name = document.getElementById('clientName').value || 'Client';
+      const service = document.getElementById('serviceType').value;
+      const details = document.getElementById('projectMsg').value || 'I want to discuss a project.';
+      const text = "Assalam-o-Alaikum Malik Ahtisham! My name is " + name + ". I am interested in " + service + ". Details: " + details;
+      window.open("https://wa.me" + encodeURIComponent(text), '_blank');
+    }
+  </script>
+
+</body>
+</html>
 
