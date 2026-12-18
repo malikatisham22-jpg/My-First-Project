@@ -222,16 +222,16 @@
         chatBody.scrollTop = chatBody.scrollHeight;
       }, 400);
     }
-
-        function sendWhatsApp() {
+    function sendWhatsApp() {
       var name = document.getElementById('clientName').value || 'Client';
       var service = document.getElementById('serviceType').value;
       var details = document.getElementById('projectMsg').value || 'I want to discuss a project.';
       var msg = "Assalam-o-Alaikum Malik Ahtisham! Name: " + name + " | Service: " + service + " | Details: " + details;
-     var url = "https://whatsapp.com" + encodeURIComponent(msg);
-var url = "https://whatsapp.com" + encodeURIComponent(msg);
-
-
+      var params = new URLSearchParams();
+      params.append("phone", "923155143318");
+      params.append("text", msg);
+      window.open("https://whatsapp.com?" + params.toString(), "_blank");
+    }
 
       window.open(url, '_blank');
     }
