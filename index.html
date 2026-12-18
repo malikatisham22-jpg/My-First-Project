@@ -223,13 +223,15 @@
       }, 400);
     }
 
-    function sendWhatsApp() {
-      const name = document.getElementById('clientName').value || 'Client';
-      const service = document.getElementById('serviceType').value;
-      const details = document.getElementById('projectMsg').value || 'I want to discuss a project.';
-      const text = "Assalam-o-Alaikum Malik Ahtisham! My name is " + name + ". I am interested in " + service + ". Details: " + details;
-      window.open("https://wa.me" + encodeURIComponent(text), '_blank');
+        function sendWhatsApp() {
+      var name = document.getElementById('clientName').value || 'Client';
+      var service = document.getElementById('serviceType').value;
+      var details = document.getElementById('projectMsg').value || 'I want to discuss a project.';
+      var msg = "Assalam-o-Alaikum Malik Ahtisham! Name: " + name + " | Service: " + service + " | Details: " + details;
+      var url = "https://whatsapp.com" + encodeURIComponent(msg);
+      window.open(url, '_blank');
     }
+
   </script>
 
 </body>
