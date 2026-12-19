@@ -4,83 +4,84 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Malik Ahtisham | AI Chatbot, WordPress & AI Ads Specialist</title>
-   <style>
+  <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; scroll-behavior: smooth; }
-    body { background: #f8fafc; color: #0f172a; line-height: 1.6; }
+    body { background: #f8fafc; color: #0f172a; line-height: 1.6; transition: 0.3s; }
     a { text-decoration: none; color: inherit; }
 
-    /* Sticky Light Glass Navbar */
-    header { background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(12px); padding: 16px 8%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #e2e8f0; }
-    .logo { font-size: 1.45rem; font-weight: 800; color: #2563eb; letter-spacing: 0.5px; }
+    header { background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(12px); padding: 16px 8%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #e2e8f0; }
+    .logo { font-size: 1.45rem; font-weight: 800; color: #2563eb; }
     .logo span { color: #0f172a; }
+    nav { display: flex; align-items: center; }
     nav a { margin-left: 22px; font-size: 0.95rem; color: #475569; font-weight: 600; transition: 0.2s; }
     nav a:hover { color: #2563eb; }
+    .theme-btn { background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe; padding: 6px 14px; border-radius: 999px; cursor: pointer; font-size: 0.85rem; font-weight: 700; margin-left: 18px; }
 
-    /* Hero Section */
-    .hero { text-align: center; padding: 95px 8% 60px; max-width: 950px; margin: auto; }
+    .hero { text-align: center; padding: 90px 8% 60px; max-width: 950px; margin: auto; }
     .badge { display: inline-block; background: #eff6ff; color: #2563eb; border: 1px solid #bfdbfe; padding: 6px 18px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; margin-bottom: 22px; }
-    .hero h1 { font-size: 2.8rem; margin-bottom: 18px; line-height: 1.25; color: #0f172a; }
+    .hero h1 { font-size: 2.7rem; margin-bottom: 18px; line-height: 1.25; color: #0f172a; }
     .typing-text { color: #2563eb; border-right: 3px solid #2563eb; padding-right: 5px; }
-    .hero p { font-size: 1.12rem; color: #475569; margin-bottom: 34px; max-width: 740px; margin-left: auto; margin-right: auto; }
+    .hero p { font-size: 1.1rem; color: #475569; margin-bottom: 34px; max-width: 740px; margin-left: auto; margin-right: auto; }
     .btn-group { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
     .btn { padding: 13px 28px; border-radius: 8px; font-weight: 600; font-size: 0.95rem; transition: 0.25s; cursor: pointer; border: none; display: inline-block; }
-    .btn-primary { background: #2563eb; color: #ffffff; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25); }
+    .btn-primary { background: #2563eb; color: #ffffff; }
     .btn-primary:hover { background: #1d4ed8; transform: translateY(-2px); }
     .btn-secondary { background: #ffffff; color: #0f172a; border: 1px solid #cbd5e1; }
     .btn-secondary:hover { border-color: #2563eb; color: #2563eb; transform: translateY(-2px); }
 
-    /* Stats Bar */
     .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; max-width: 1050px; margin: 20px auto 40px; padding: 0 8%; }
-    .stat-card { background: #ffffff; border: 1px solid #e2e8f0; padding: 22px; border-radius: 12px; text-align: center; box-shadow: 0 2px 10px rgba(15, 23, 42, 0.03); }
+    .stat-card { background: #ffffff; border: 1px solid #e2e8f0; padding: 22px; border-radius: 12px; text-align: center; }
     .stat-num { font-size: 1.9rem; font-weight: 800; color: #2563eb; }
     .stat-label { font-size: 0.9rem; color: #475569; margin-top: 4px; }
 
-    /* Sections & Cards */
     section { padding: 65px 8%; max-width: 1150px; margin: auto; }
-    h2 { font-size: 2.05rem; text-align: center; margin-bottom: 10px; color: #0f172a; }
+    h2 { font-size: 2rem; text-align: center; margin-bottom: 10px; color: #0f172a; }
     .subtitle { text-align: center; color: #475569; margin-bottom: 42px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px; }
-    .card { background: #ffffff; padding: 28px; border-radius: 14px; border: 1px solid #e2e8f0; transition: 0.25s; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04); }
-    .card:hover { transform: translateY(-5px); border-color: #2563eb; box-shadow: 0 12px 28px rgba(37, 99, 235, 0.1); }
+    .card { background: #ffffff; padding: 28px; border-radius: 14px; border: 1px solid #e2e8f0; transition: 0.25s; display: flex; flex-direction: column; justify-content: space-between; }
+    .card:hover { transform: translateY(-5px); border-color: #2563eb; }
     .card h3 { font-size: 1.25rem; margin-bottom: 10px; color: #2563eb; }
     .card p { color: #334155; font-size: 0.95rem; margin-bottom: 16px; }
-    .tag { display: inline-block; background: #eff6ff; color: #2563eb; padding: 4px 10px; border-radius: 6px; font-size: 0.8rem; font-weight: 600; margin-right: 6px; margin-top: 6px; border: 1px solid #dbeafe; }
+    .tag { display: inline-block; background: #eff6ff; color: #2563eb; padding: 4px 10px; border-radius: 6px; font-size: 0.8rem; font-weight: 600; margin-right: 6px; margin-top: 6px; }
 
-    /* Pricing Cards */
-    .price-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 30px; position: relative; transition: 0.25s; box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04); }
+    .price-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 30px; position: relative; }
     .price-card.featured { border: 2px solid #2563eb; background: linear-gradient(180deg, #eff6ff 0%, #ffffff 35%); }
     .popular-tag { position: absolute; top: -12px; right: 20px; background: #2563eb; color: #ffffff; font-size: 0.75rem; font-weight: 800; padding: 4px 12px; border-radius: 999px; }
-    .price-card h3 { color: #0f172a; }
     .price { font-size: 2rem; font-weight: 800; color: #2563eb; margin: 12px 0; }
     .price span { font-size: 0.9rem; color: #64748b; font-weight: 400; }
     .price-list { list-style: none; margin: 18px 0 24px; color: #334155; font-size: 0.92rem; }
     .price-list li { margin-bottom: 10px; }
 
-    /* Filter Buttons */
     .filter-bar { display: flex; justify-content: center; gap: 10px; margin-bottom: 30px; flex-wrap: wrap; }
-    .filter-btn { background: #ffffff; color: #475569; border: 1px solid #cbd5e1; padding: 8px 18px; border-radius: 999px; cursor: pointer; font-size: 0.9rem; font-weight: 500; transition: 0.2s; }
+    .filter-btn { background: #ffffff; color: #475569; border: 1px solid #cbd5e1; padding: 8px 18px; border-radius: 999px; cursor: pointer; font-size: 0.9rem; }
     .filter-btn.active, .filter-btn:hover { background: #2563eb; color: #ffffff; font-weight: 600; border-color: #2563eb; }
 
-    /* FAQ Accordion */
     .faq-container { max-width: 750px; margin: auto; }
-    .faq-item { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; margin-bottom: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03); }
+    .faq-item { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; margin-bottom: 12px; overflow: hidden; }
     .faq-question { width: 100%; background: none; border: none; color: #0f172a; padding: 18px 20px; text-align: left; font-size: 1rem; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
-    .faq-question span { color: #2563eb; font-size: 1.2rem; }
-    .faq-answer { padding: 0 20px; max-height: 0; overflow: hidden; color: #475569; font-size: 0.94rem; transition: max-height 0.3s ease, padding 0.3s ease; }
+    .faq-answer { padding: 0 20px; max-height: 0; overflow: hidden; color: #475569; font-size: 0.94rem; transition: 0.3s; }
     .faq-item.open .faq-answer { padding: 0 20px 18px; max-height: 200px; }
 
-    /* Contact Form */
-    .contact-box { background: #ffffff; padding: 36px; border-radius: 14px; border: 1px solid #e2e8f0; max-width: 650px; margin: auto; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05); }
+    .contact-box { background: #ffffff; padding: 36px; border-radius: 14px; border: 1px solid #e2e8f0; max-width: 650px; margin: auto; }
     .form-group { margin-bottom: 16px; text-align: left; }
     label { display: block; margin-bottom: 6px; font-size: 0.9rem; font-weight: 600; color: #334155; }
     input, select, textarea { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #cbd5e1; background: #f8fafc; color: #0f172a; font-size: 0.95rem; }
-    input:focus, select:focus, textarea:focus { outline: none; border-color: #2563eb; background: #ffffff; }
 
     footer { text-align: center; padding: 26px; color: #64748b; font-size: 0.9rem; background: #ffffff; border-top: 1px solid #e2e8f0; margin-top: 40px; }
-    footer a { color: #2563eb !important; font-weight: 600; }
-    @media (max-width: 650px) { .hero h1 { font-size: 2rem; } nav { display: none; } }
-  </style>
 
+    /* Dark Mode */
+    body.dark-mode { background: #09090b; color: #fafafa; }
+    body.dark-mode header { background: rgba(9, 9, 11, 0.94); border-bottom-color: #27272a; }
+    body.dark-mode .logo, body.dark-mode .typing-text, body.dark-mode .stat-num, body.dark-mode .card h3, body.dark-mode .price { color: #10b981; }
+    body.dark-mode .logo span, body.dark-mode .hero h1, body.dark-mode h2, body.dark-mode .price-card h3, body.dark-mode .faq-question { color: #fafafa; }
+    body.dark-mode nav a, body.dark-mode .hero p, body.dark-mode .subtitle, body.dark-mode .stat-label, body.dark-mode .faq-answer { color: #a1a1aa; }
+    body.dark-mode .badge, body.dark-mode .tag, body.dark-mode .theme-btn { background: rgba(16, 185, 129, 0.12); color: #10b981; border-color: rgba(16, 185, 129, 0.3); }
+    body.dark-mode .btn-primary, body.dark-mode .popular-tag, body.dark-mode .filter-btn.active { background: #10b981; color: #09090b; border-color: #10b981; }
+    body.dark-mode .btn-secondary, body.dark-mode .filter-btn, body.dark-mode .stat-card, body.dark-mode .card, body.dark-mode .price-card, body.dark-mode .faq-item, body.dark-mode .contact-box, body.dark-mode footer { background: #18181b; color: #fafafa; border-color: #27272a; }
+    body.dark-mode .card p, body.dark-mode .price-list, body.dark-mode label { color: #d4d4d8; }
+    body.dark-mode input, body.dark-mode select, body.dark-mode textarea { background: #09090b; color: #fafafa; border-color: #27272a; }
+    @media (max-width: 650px) { .hero h1 { font-size: 2rem; } nav a { display: none; } }
+  </style>
 </head>
 <body>
 
@@ -92,6 +93,7 @@
       <a href="#pricing">Packages</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
+      <button class="theme-btn" id="themeToggle" onclick="toggleTheme()">🌙 Dark</button>
     </nav>
   </header>
 
@@ -106,22 +108,10 @@
   </div>
 
   <div class="stats-grid">
-    <div class="stat-card">
-      <div class="stat-num">24/7</div>
-      <div class="stat-label">Automated Lead Capture</div>
-    </div>
-    <div class="stat-card">
-      <div class="stat-num">1+ Year</div>
-      <div class="stat-label">AI Chatbot & Web Experience</div>
-    </div>
-    <div class="stat-card">
-      <div class="stat-num">2–4 Days</div>
-      <div class="stat-label">Fast Project Delivery</div>
-    </div>
-    <div class="stat-card">
-      <div class="stat-num">100%</div>
-      <div class="stat-label">Custom Tailored Workflows</div>
-    </div>
+    <div class="stat-card"><div class="stat-num">24/7</div><div class="stat-label">Automated Lead Capture</div></div>
+    <div class="stat-card"><div class="stat-num">1+ Year</div><div class="stat-label">AI & Web Experience</div></div>
+    <div class="stat-card"><div class="stat-num">2–4 Days</div><div class="stat-label">Fast Project Delivery</div></div>
+    <div class="stat-card"><div class="stat-num">100%</div><div class="stat-label">Custom Tailored Workflows</div></div>
   </div>
 
   <section id="services">
@@ -129,224 +119,8 @@
     <p class="subtitle">End-to-end digital and AI automation solutions tailored for your business</p>
     <div class="grid">
       <div class="card">
-        <div>
-          <h3>Botpress AI Chatbots</h3>
-          <p>Custom 24/7 AI receptionists for websites and WhatsApp that answer FAQs, capture leads, and book appointments directly into Google Calendar.</p>
-        </div>
-        <div>
-          <span class="tag">Botpress</span>
-          <span class="tag">Google Calendar</span>
-          <span class="tag">WhatsApp AI</span>
-        </div>
+        <div><h3>Botpress AI Chatbots</h3><p>Custom 24/7 AI receptionists for websites and WhatsApp that answer FAQs, capture leads, and book appointments directly into Google Calendar.</p></div>
+        <div><span class="tag">Botpress</span><span class="tag">Google Calendar</span><span class="tag">WhatsApp AI</span></div>
       </div>
       <div class="card">
-        <div>
-          <h3>WordPress Websites</h3>
-          <p>Fast, responsive, SEO-friendly business websites and landing pages built with Elementor—complete with integrated AI chat support.</p>
-        </div>
-        <div>
-          <span class="tag">WordPress</span>
-          <span class="tag">Elementor</span>
-          <span class="tag">SEO Ready</span>
-        </div>
-      </div>
-      <div class="card">
-        <div>
-          <h3>TikTok & Reels AI Video Ads</h3>
-          <p>Scroll-stopping vertical (9:16) AI commercial ads with custom hooks, persuasive scripts, AI voiceovers, and dynamic captions.</p>
-        </div>
-        <div>
-          <span class="tag">TikTok Ads</span>
-          <span class="tag">Instagram Reels</span>
-          <span class="tag">AI Commercials</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <h2>Featured Work</h2>
-    <p class="subtitle">Click a category below to filter my work (or test my live AI bot in the bottom-right corner!)</p>
-    <div class="filter-bar">
-      <button class="filter-btn active" onclick="filterProjects('all', this)">All Projects</button>
-      <button class="filter-btn" onclick="filterProjects('ai', this)">AI Chatbots</button>
-      <button class="filter-btn" onclick="filterProjects('web', this)">WordPress</button>
-      <button class="filter-btn" onclick="filterProjects('ads', this)">AI Video Ads</button>
-    </div>
-    <div class="grid">
-      <div class="card project-item" data-category="ai">
-        <div>
-          <h3>SmileCare Dental AI Receptionist</h3>
-          <p>An intelligent 24/7 clinic assistant built with Botpress that answers patient questions and books appointments automatically into Google Calendar.</p>
-        </div>
-        <div>
-          <span class="tag">Botpress AI</span>
-          <span class="tag">Healthcare</span>
-        </div>
-      </div>
-      <div class="card project-item" data-category="web">
-        <div>
-          <h3>Modern Clinic & Agency Landing Page</h3>
-          <p>High-speed responsive website built with WordPress & Elementor featuring lead capture forms and embedded AI customer support.</p>
-        </div>
-        <div>
-          <span class="tag">WordPress</span>
-          <span class="tag">Elementor</span>
-        </div>
-      </div>
-      <div class="card project-item" data-category="ads">
-        <div>
-          <h3>Commercial AI Video Ad Campaigns</h3>
-          <p>High-retention short-form vertical commercials crafted for e-commerce and service brands to boost social media conversions.</p>
-        </div>
-        <div>
-          <span class="tag">TikTok / Reels</span>
-          <span class="tag">AI Voiceover</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="pricing">
-    <h2>Service Packages</h2>
-    <p class="subtitle">Transparent packages designed for startups, clinics, and growing businesses</p>
-    <div class="grid">
-      <div class="price-card">
-        <h3>Starter AI Bot</h3>
-        <div class="price">$50 <span>/ one-time</span></div>
-        <ul class="price-list">
-          <li>✔ Custom Botpress Q&A Chatbot</li>
-          <li>✔ Trained on Your Website / PDFs</li>
-          <li>✔ Lead Capture (Name, Email, Phone)</li>
-          <li>✔ Website Embed Setup</li>
-        </ul>
-        <button class="btn btn-secondary" style="width: 100%;" onclick="selectPackage('Starter AI Bot ($50)')">Select Package</button>
-      </div>
-      <div class="price-card featured">
-        <span class="popular-tag">MOST POPULAR</span>
-        <h3>AI Receptionist + Calendar</h3>
-        <div class="price">$120 <span>/ one-time</span></div>
-        <ul class="price-list">
-          <li>✔ Everything in Starter AI Bot</li>
-          <li>✔ Google Calendar Live Appointment Booking</li>
-          <li>✔ WhatsApp / Website Integration</li>
-          <li>✔ Google Sheets Lead Sync</li>
-        </ul>
-        <button class="btn btn-primary" style="width: 100%;" onclick="selectPackage('AI Receptionist + Calendar ($120)')">Select Package</button>
-      </div>
-      <div class="price-card">
-        <h3>Website + AI Combo</h3>
-        <div class="price">$180 <span>/ one-time</span></div>
-        <ul class="price-list">
-          <li>✔ Modern WordPress Landing Page</li>
-          <li>✔ Mobile-Responsive & Speed Optimized</li>
-          <li>✔ Built-in 24/7 AI Chatbot Assistant</li>
-          <li>✔ Direct WhatsApp & Contact Forms</li>
-        </ul>
-        <button class="btn btn-secondary" style="width: 100%;" onclick="selectPackage('Website + AI Combo ($180)')">Select Package</button>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq">
-    <h2>Frequently Asked Questions</h2>
-    <p class="subtitle">Quick answers to common questions from business owners</p>
-    <div class="faq-container">
-      <div class="faq-item">
-        <button class="faq-question" onclick="toggleFaq(this)">How fast can you build and launch my AI Chatbot? <span>+</span></button>
-        <div class="faq-answer">Most custom Botpress AI Chatbots and WordPress landing pages are built, tested, and launched within 2 to 4 business days.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-question" onclick="toggleFaq(this)">Can the AI Chatbot book appointments directly into my calendar? <span>+</span></button>
-        <div class="faq-answer">Yes! I integrate your Botpress AI assistant directly with Google Calendar so clients can check open slots and book meetings automatically 24/7.</div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-question" onclick="toggleFaq(this)">Do I need any coding skills to manage it later? <span>+</span></button>
-        <div class="faq-answer">Not at all. Once delivered, everything runs automatically, and I provide a clear walkthrough showing how you can view leads and update information anytime.</div>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact">
-    <h2>Start Your Project</h2>
-    <p class="subtitle">Fill out the quick form below to message me directly on WhatsApp</p>
-    <div class="contact-box">
-      <div class="form-group">
-        <label>Your Name</label>
-        <input type="text" id="clientName" placeholder="Enter your name" />
-      </div>
-      <div class="form-group">
-        <label>Service / Package Needed</label>
-        <select id="serviceType">
-          <option value="Botpress AI Chatbot">Botpress AI Chatbot (Website / WhatsApp)</option>
-          <option value="AI Receptionist + Calendar ($120)">AI Receptionist + Calendar ($120)</option>
-          <option value="Starter AI Bot ($50)">Starter AI Bot ($50)</option>
-          <option value="Website + AI Combo ($180)">Website + AI Combo ($180)</option>
-          <option value="TikTok / Reels AI Video Ads">TikTok / Reels AI Video Ads</option>
-        </select>
-      </div>
-      <div class="form-group">
-        <label>Project Details</label>
-        <textarea id="projectMsg" rows="3" placeholder="Tell me briefly about your business or requirements..."></textarea>
-      </div>
-      <button class="btn btn-primary" style="width: 100%;" onclick="sendWhatsApp()">Send Message on WhatsApp</button>
-    </div>
-  </section>
-
-  <footer>
-    &copy; 2026 Malik Ahtisham. All Rights Reserved. | <a href="https://fiverr.com" target="_blank" style="color: #38bdf8;">Fiverr Profile</a>
-  </footer>
-
-  <script>
-    const words = ["24/7 AI Chatbots", "WordPress Websites", "TikTok AI Video Ads"];
-    let wordIdx = 0, charIdx = 0, isDeleting = false;
-    function typeEffect() {
-      const el = document.getElementById("typing");
-      if (!el) return;
-      const current = words[wordIdx];
-      el.textContent = isDeleting ? current.substring(0, charIdx--) : current.substring(0, charIdx++);
-      if (!isDeleting && charIdx === current.length + 1) { isDeleting = true; setTimeout(typeEffect, 1500); return; }
-      if (isDeleting && charIdx === 0) { isDeleting = false; wordIdx = (wordIdx + 1) % words.length; }
-      setTimeout(typeEffect, isDeleting ? 50 : 100);
-    }
-    typeEffect();
-
-    function filterProjects(category, btn) {
-      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      document.querySelectorAll('.project-item').forEach(item => {
-        item.style.display = (category === 'all' || item.getAttribute('data-category') === category) ? 'flex' : 'none';
-      });
-    }
-
-    function selectPackage(pkgName) {
-      document.getElementById('serviceType').value = pkgName;
-      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
-    }
-
-    function toggleFaq(btn) {
-      const item = btn.parentElement;
-      item.classList.toggle('open');
-      btn.querySelector('span').textContent = item.classList.contains('open') ? '−' : '+';
-    }
-
-    function sendWhatsApp() {
-      var name = document.getElementById('clientName').value || 'Client';
-      var service = document.getElementById('serviceType').value;
-      var details = document.getElementById('projectMsg').value || 'I want to discuss a project.';
-      var msg = "Assalam-o-Alaikum Malik Ahtisham! Name: " + name + " | Service: " + service + " | Details: " + details;
-      var params = new URLSearchParams();
-      params.append("phone", "923155143318");
-      params.append("text", msg);
-      window.open("https://whatsapp.com?" + params.toString(), "_blank");
-    }
-  </script>
-
-    </script>
-
-    <script src="https://cdn.botpress.cloud/webchat/v3.7/inject.js"></script>
-<script src="https://files.bpcontent.cloud/2026/11/26/09/20261126095310-Q56AYPJY.js" defer></script>
-    
-</body>
-</html>
-
+        <div><h3>WordPress Websites</h3><p>Fast, responsive, SEO-friendly business websites and landing pages built with Elementor—complete with integrated AI chat support.</p></div>
