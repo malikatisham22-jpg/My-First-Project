@@ -169,6 +169,174 @@
       <button class="filter-btn" onclick="filterProjects('web', this)">WordPress</button>
       <button class="filter-btn" onclick="filterProjects('ads', this)">AI Video Ads</button>
     </div>
+    <div class="grid">
+      <div class="card project-item" data-category="ai">
+        <div>
+          <h3>SmileCare Dental AI Receptionist</h3>
+          <p>An intelligent 24/7 clinic assistant built with Botpress that answers patient questions and books appointments automatically into Google Calendar.</p>
+        </div>
+        <div>
+          <span class="tag">Botpress AI</span>
+          <span class="tag">Healthcare</span>
+        </div>
+      </div>
+      <div class="card project-item" data-category="web">
+        <div>
+          <h3>Modern Clinic & Agency Landing Page</h3>
+          <p>High-speed responsive website built with WordPress & Elementor featuring lead capture forms and embedded AI customer support.</p>
+        </div>
+        <div>
+          <span class="tag">WordPress</span>
+          <span class="tag">Elementor</span>
+        </div>
+      </div>
+      <div class="card project-item" data-category="ads">
+        <div>
+          <h3>Commercial AI Video Ad Campaigns</h3>
+          <p>High-retention short-form vertical commercials crafted for e-commerce and service brands to boost social media conversions.</p>
+        </div>
+        <div>
+          <span class="tag">TikTok / Reels</span>
+          <span class="tag">AI Voiceover</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2>Service Packages</h2>
+    <p class="subtitle">Transparent packages designed for startups, clinics, and growing businesses</p>
+    <div class="grid">
+      <div class="price-card">
+        <h3>Starter AI Bot</h3>
+        <div class="price">$50 <span>/ one-time</span></div>
+        <ul class="price-list">
+          <li>✔ Custom Botpress Q&A Chatbot</li>
+          <li>✔ Trained on Your Website / PDFs</li>
+          <li>✔ Lead Capture (Name, Email, Phone)</li>
+          <li>✔ Website Embed Setup</li>
+        </ul>
+        <button class="btn btn-secondary" style="width: 100%;" onclick="selectPackage('Starter AI Bot ($50)')">Select Package</button>
+      </div>
+      <div class="price-card featured">
+        <span class="popular-tag">MOST POPULAR</span>
+        <h3>AI Receptionist + Calendar</h3>
+        <div class="price">$120 <span>/ one-time</span></div>
+        <ul class="price-list">
+          <li>✔ Everything in Starter AI Bot</li>
+          <li>✔ Google Calendar Live Appointment Booking</li>
+          <li>✔ WhatsApp / Website Integration</li>
+          <li>✔ Google Sheets Lead Sync</li>
+        </ul>
+        <button class="btn btn-primary" style="width: 100%;" onclick="selectPackage('AI Receptionist + Calendar ($120)')">Select Package</button>
+      </div>
+      <div class="price-card">
+        <h3>Website + AI Combo</h3>
+        <div class="price">$180 <span>/ one-time</span></div>
+        <ul class="price-list">
+          <li>✔ Modern WordPress Landing Page</li>
+          <li>✔ Mobile-Responsive & Speed Optimized</li>
+          <li>✔ Built-in 24/7 AI Chatbot Assistant</li>
+          <li>✔ Direct WhatsApp & Contact Forms</li>
+        </ul>
+        <button class="btn btn-secondary" style="width: 100%;" onclick="selectPackage('Website + AI Combo ($180)')">Select Package</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>Frequently Asked Questions</h2>
+    <p class="subtitle">Quick answers to common questions from business owners</p>
+    <div class="faq-container">
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">How fast can you build and launch my AI Chatbot? <span>+</span></button>
+        <div class="faq-answer">Most custom Botpress AI Chatbots and WordPress landing pages are built, tested, and launched within 2 to 4 business days.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">Can the AI Chatbot book appointments directly into my calendar? <span>+</span></button>
+        <div class="faq-answer">Yes! I integrate your Botpress AI assistant directly with Google Calendar so clients can check open slots and book meetings automatically 24/7.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">Do I need any coding skills to manage it later? <span>+</span></button>
+        <div class="faq-answer">Not at all. Once delivered, everything runs automatically, and I provide a clear walkthrough showing how you can view leads and update information anytime.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Start Your Project</h2>
+    <p class="subtitle">Fill out the quick form below to message me directly on WhatsApp</p>
+    <div class="contact-box">
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" id="clientName" placeholder="Enter your name" />
+      </div>
+      <div class="form-group">
+        <label>Service / Package Needed</label>
+        <select id="serviceType">
+          <option value="Botpress AI Chatbot">Botpress AI Chatbot (Website / WhatsApp)</option>
+          <option value="AI Receptionist + Calendar ($120)">AI Receptionist + Calendar ($120)</option>
+          <option value="Starter AI Bot ($50)">Starter AI Bot ($50)</option>
+          <option value="Website + AI Combo ($180)">Website + AI Combo ($180)</option>
+          <option value="TikTok / Reels AI Video Ads">TikTok / Reels AI Video Ads</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Project Details</label>
+        <textarea id="projectMsg" rows="3" placeholder="Tell me briefly about your business or requirements..."></textarea>
+      </div>
+      <button class="btn btn-primary" style="width: 100%;" onclick="sendWhatsApp()">Send Message on WhatsApp</button>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 Malik Ahtisham. All Rights Reserved. | <a href="https://fiverr.com" target="_blank" style="color: #38bdf8;">Fiverr Profile</a>
+  </footer>
+
+  <script>
+    const words = ["24/7 AI Chatbots", "WordPress Websites", "TikTok AI Video Ads"];
+    let wordIdx = 0, charIdx = 0, isDeleting = false;
+    function typeEffect() {
+      const el = document.getElementById("typing");
+      if (!el) return;
+      const current = words[wordIdx];
+      el.textContent = isDeleting ? current.substring(0, charIdx--) : current.substring(0, charIdx++);
+      if (!isDeleting && charIdx === current.length + 1) { isDeleting = true; setTimeout(typeEffect, 1500); return; }
+      if (isDeleting && charIdx === 0) { isDeleting = false; wordIdx = (wordIdx + 1) % words.length; }
+      setTimeout(typeEffect, isDeleting ? 50 : 100);
+    }
+    typeEffect();
+
+    function filterProjects(category, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.project-item').forEach(item => {
+        item.style.display = (category === 'all' || item.getAttribute('data-category') === category) ? 'flex' : 'none';
+      });
+    }
+
+    function selectPackage(pkgName) {
+      document.getElementById('serviceType').value = pkgName;
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function toggleFaq(btn) {
+      const item = btn.parentElement;
+      item.classList.toggle('open');
+      btn.querySelector('span').textContent = item.classList.contains('open') ? '−' : '+';
+    }
+
+    function sendWhatsApp() {
+      var name = document.getElementById('clientName').value || 'Client';
+      var service = document.getElementById('serviceType').value;
+      var details = document.getElementById('projectMsg').value || 'I want to discuss a project.';
+      var msg = "Assalam-o-Alaikum Malik Ahtisham! Name: " + name + " | Service: " + service + " | Details: " + details;
+      var params = new URLSearchParams();
+      params.append("phone", "923155143318");
+      params.append("text", msg);
+      window.open("https://whatsapp.com?" + params.toString(), "_blank");
+    }
+  </script>
 
     </script>
 
