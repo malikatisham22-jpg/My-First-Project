@@ -79,6 +79,9 @@
     body.dark-mode .card p, body.dark-mode .price-list, body.dark-mode label { color: #d4d4d8; }
     body.dark-mode input, body.dark-mode select, body.dark-mode textarea { background: #09090b; color: #fafafa; border-color: #27272a; }
     @media (max-width: 650px) { .hero h1 { font-size: 2rem; } nav a { display: none; } }
+    .profile-pic { width: 135px; height: 135px; border-radius: 50%; object-fit: cover; border: 4px solid #2563eb; margin-bottom: 18px; box-shadow: 0 8px 20px rgba(37, 99, 235, 0.2); }
+body.dark-mode .profile-pic { border-color: #10b981; box-shadow: 0 8px 20px rgba(16, 185, 129, 0.25); }
+
   </style>
 </head>
 <body>
@@ -96,6 +99,8 @@
   </header>
 
   <div class="hero">
+    <img src="profile.jpg" alt="Malik Ahtisham" class="profile-pic" />
+
     <span class="badge">● Available for New Freelance Projects</span>
     <h1>I Build <span class="typing-text" id="typing">24/7 AI Chatbots</span><br>That Automate & Scale Your Business</h1>
     <p>Helping clinics, agencies, and e-commerce brands capture more leads, automate customer support, and book appointments 24/7 using Botpress AI, WordPress, and AI Video Ads.</p>
@@ -259,7 +264,6 @@
     } else {
       document.getElementById('themeToggle').textContent = '🌙 Dark';
     }
-
 
     function sendWhatsApp() {
       var name = document.getElementById('clientName').value || 'Client';
