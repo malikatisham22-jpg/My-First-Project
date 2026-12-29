@@ -99,6 +99,14 @@ body.dark-mode .profile-pic { border-color: #10b981; box-shadow: 0 8px 20px rgba
   .hero > *:not(#ai-bg-canvas) { position: relative; z-index: 1; }
 #pricing > *:not(video) { position: relative; z-index: 1; }
   #testimonials > *:not(video) { position: relative; z-index: 1; }
+    #pricing, #testimonials {
+    border-radius: 0 !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 12%, black 88%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, black 12%, black 88%, transparent 100%);
+  }
+
 </style>
 </head>
 <body>
