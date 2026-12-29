@@ -284,23 +284,34 @@ body.dark-mode .profile-pic { border-color: #10b981; box-shadow: 0 8px 20px rgba
     </div>
   </section>
 
-  <section id="contact">
+   <section id="contact">
     <h2>Start Your Project</h2>
     <p class="subtitle">Fill out the quick form below to message me directly on WhatsApp</p>
-    <div class="contact-box">
-      <div class="form-group"><label>Your Name</label><input type="text" id="clientName" placeholder="Enter your name" /></div>
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 22px;">
+      <span class="tag" style="padding: 6px 14px; font-size: 0.85rem; color: #10b981; border-color: rgba(16,185,129,0.4);">🟢 2 Client Slots Available This Week</span>
+      <span class="tag" style="padding: 6px 14px; font-size: 0.85rem;">⚡ Avg. Reply Time: Under 15 Mins</span>
+    </div>
+    <div class="contact-box" style="border: 1px solid rgba(16, 185, 129, 0.35); box-shadow: 0 12px 35px rgba(16, 185, 129, 0.12); backdrop-filter: blur(10px);">
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" id="clientName" placeholder="e.g. Ali Raza or Clinic / Agency Name">
+      </div>
       <div class="form-group">
         <label>Service / Package Needed</label>
         <select id="serviceType">
           <option value="Botpress AI Chatbot">Botpress AI Chatbot (Website / WhatsApp)</option>
-          <option value="AI Receptionist + Calendar ($120)">AI Receptionist + Calendar ($120)</option>
-          <option value="Starter AI Bot ($50)">Starter AI Bot ($50)</option>
-          <option value="Website + AI Combo ($180)">Website + AI Combo ($180)</option>
+          <option value="Starter AI Bot" data-pkr="Starter AI Bot (PKR 12,000)" data-usd="Starter AI Bot ($50)">Starter AI Bot (PKR 12,000)</option>
+          <option value="AI Receptionist + Calendar" data-pkr="AI Receptionist + Calendar (PKR 28,000)" data-usd="AI Receptionist + Calendar ($120)">AI Receptionist + Calendar (PKR 28,000)</option>
+          <option value="Website + AI Combo" data-pkr="Website + AI Combo (PKR 40,000)" data-usd="Website + AI Combo ($180)">Website + AI Combo (PKR 40,000)</option>
           <option value="TikTok / Reels AI Video Ads">TikTok / Reels AI Video Ads</option>
         </select>
       </div>
-      <div class="form-group"><label>Project Details</label><textarea id="projectMsg" rows="3" placeholder="Tell me briefly about your business or requirements..."></textarea></div>
-      <button class="btn btn-primary" style="width: 100%;" onclick="sendWhatsApp()">Send Message on WhatsApp</button>
+      <div class="form-group">
+        <label>Project Details</label>
+        <textarea id="projectMsg" rows="3" placeholder="Tell me briefly about your business, website, or chatbot goal..."></textarea>
+      </div>
+      <button class="btn btn-primary" style="width: 100%; font-size: 1rem; padding: 14px;" onclick="sendWhatsApp()">💬 Send Message on WhatsApp →</button>
+      <p style="text-align: center; font-size: 0.8rem; opacity: 0.7; margin-top: 12px; margin-bottom: 0;">🔒 100% Free Consultation • No Obligation</p>
     </div>
   </section>
 
@@ -370,6 +381,12 @@ body.dark-mode .profile-pic { border-color: #10b981; box-shadow: 0 8px 20px rgba
         const val = curr === 'PKR' ? el.getAttribute('data-pkr') : el.getAttribute('data-usd');
         el.innerHTML = val + ' <span>/ one-time</span>';
       });
+            document.querySelectorAll('#serviceType option[data-pkr]').forEach(opt => {
+        const label = curr === 'PKR' ? opt.getAttribute('data-pkr') : opt.getAttribute('data-usd');
+        opt.textContent = label;
+        opt.value = label;
+      });
+
     }
         const canvas = document.getElementById('ai-bg-canvas');
     if (canvas) {
