@@ -106,7 +106,38 @@ body.dark-mode .profile-pic { border-color: #10b981; box-shadow: 0 8px 20px rgba
     -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 12%, black 88%, transparent 100%);
     mask-image: linear-gradient(to bottom, transparent 0%, black 12%, black 88%, transparent 100%);
   }
-
+  /* Featured Work 2x2 Symmetrical Grid & Smooth Animations */
+  #projects .grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 24px !important;
+    align-items: stretch !important;
+  }
+  @media (max-width: 768px) {
+    #projects .grid {
+      grid-template-columns: 1fr !important;
+    }
+  }
+  #projects .project-item {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease !important;
+    animation: cardFadeUp 0.7s ease both;
+  }
+  #projects .project-item:nth-child(1) { animation-delay: 0.05s; }
+  #projects .project-item:nth-child(2) { animation-delay: 0.15s; }
+  #projects .project-item:nth-child(3) { animation-delay: 0.25s; }
+  #projects .project-item:nth-child(4) { animation-delay: 0.35s; }
+  #projects .project-item:hover {
+    transform: translateY(-8px) !important;
+    border-color: #10b981 !important;
+    box-shadow: 0 16px 36px rgba(16, 185, 129, 0.18) !important;
+  }
+  @keyframes cardFadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
 </style>
 </head>
 <body>
